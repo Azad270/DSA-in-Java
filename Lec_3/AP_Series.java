@@ -6,7 +6,7 @@ public class AP_Series {
         int d = sc.nextInt();
         int n = sc.nextInt();
 
-        for(int i = 0; i <= n; i++){
+        for(int i = 0; i < n; i++){
             System.out.println(a);
             a += d;
         }
